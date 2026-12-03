@@ -1,7 +1,7 @@
 {
-  "version": "5.1.408",
-  "notes": "5.1.408: Neue Seiten Setlisten und Datenaustausch – StageCase-Paket für StageCase Go und den StageCase Player (Songs, Akkorde, Texte, Click, Ansagen, Stems, Kits, User) hin und zurück. Song bearbeiten mit Raster für alle Spuren, beliebig viele Textspuren, Text teilen, Rückgängig oben. Stems exportieren, Set-Daten sicherer in Live abgelegt, Gerätesteuerung mit MIDI-Monitor und Lernen.",
-  "date": "2026-11-30",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.408/StageCase-5.1.408.dmg",
-  "sha256": "17eca454ca5d14a2b22802598b845fe23888c6d9564771fec0713e241c177568"
+  "version": "5.1.414",
+  "notes": "Player: Paket-Ordner mit Meldung bei neuem Stand, Holen aus dem Ordner, Warnung bei anderem Projekt, Aufnahmen-Vergleich in der Vorschau",
+  "date": "2026-12-03",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.414/StageCase-5.1.414.dmg",
+  "sha256": "c8e454bb3d79dd678c7825f0a3f081274c570012b071735edec9ef617ae16216"
 }
