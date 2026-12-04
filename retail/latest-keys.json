@@ -1,7 +1,7 @@
 {
-  "version": "5.1.416",
-  "notes": "Datenaustausch als Projektkacheln, Player sendet direkt in den Ordner",
+  "version": "5.1.425",
+  "notes": "Datenaustausch in zwei Zeilen Senden/Empfangen, automatische Umbenennung bei gleichem Projektnamen, Wiederherstellen repariert, Pakete mit allen Songs und Setlisten, Go zeigt nur das geöffnete Projekt",
   "date": "2026-12-04",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.416/StageCase-5.1.416.dmg",
-  "sha256": "c135d029bcf9e83175db96bac84eea9a9ad4c89775edd9d2827b9c5d327f991e"
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.425/StageCase-5.1.425.dmg",
+  "sha256": "49368a036edef6d0c3f6d592afb4f638bd399777b3f064d3a53be6ee87e1f085"
 }
