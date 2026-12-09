@@ -1,7 +1,7 @@
 {
-  "version": "5.1.425",
-  "notes": "Datenaustausch in zwei Zeilen Senden/Empfangen, automatische Umbenennung bei gleichem Projektnamen, Wiederherstellen repariert, Pakete mit allen Songs und Setlisten, Go zeigt nur das geöffnete Projekt",
-  "date": "2026-12-04",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.425/StageCase-5.1.425.dmg",
-  "sha256": "49368a036edef6d0c3f6d592afb4f638bd399777b3f064d3a53be6ee87e1f085"
+  "version": "5.1.478",
+  "notes": "In-Ear-Presets: je AUX nur ein Preset beim Songwechsel; Click-Aufnahme aus Live; Stems-Seite mit allen Songs",
+  "date": "2026-12-09",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.478/StageCase-5.1.478.dmg",
+  "sha256": "587f8918d2f5f87b91b1eaeac9e56055a08db6f9dc7ab149c4c1da5e0043eb09"
 }
