@@ -1,7 +1,7 @@
 {
-  "version": "5.1.478",
-  "notes": "In-Ear-Presets: je AUX nur ein Preset beim Songwechsel; Click-Aufnahme aus Live; Stems-Seite mit allen Songs",
+  "version": "5.1.479",
+  "notes": "In-Ear-Presets: AUX-Vorrang jetzt auch in StageCase selbst, Song-Preset vor Standard",
   "date": "2026-12-09",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.478/StageCase-5.1.478.dmg",
-  "sha256": "587f8918d2f5f87b91b1eaeac9e56055a08db6f9dc7ab149c4c1da5e0043eb09"
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.479/StageCase-5.1.479.dmg",
+  "sha256": "657b7c0538f9ea9c37528f6af3cfcbf85cf8e8db724c5df637790923d5cdc5e2"
 }
