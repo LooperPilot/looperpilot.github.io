@@ -1,7 +1,7 @@
 {
-  "version": "5.1.479",
-  "notes": "In-Ear-Presets: AUX-Vorrang jetzt auch in StageCase selbst, Song-Preset vor Standard",
-  "date": "2026-12-09",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.479/StageCase-5.1.479.dmg",
-  "sha256": "657b7c0538f9ea9c37528f6af3cfcbf85cf8e8db724c5df637790923d5cdc5e2"
+  "version": "5.1.492",
+  "notes": "5.1.492: Stems mit Wellenform im Player, Übe-Spuren-Klammer und Warnung, Einzähler-Ansage, Spurauswahl bei Stems, Fähnchen auf die 1, Gerätesteuerung im Player",
+  "date": "2026-12-11",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.492/StageCase-5.1.492.dmg",
+  "sha256": "f01a92f7ab0da9ad2bb1f7ea08d6727e228de869954d40a1050b329ee043cee7"
 }
