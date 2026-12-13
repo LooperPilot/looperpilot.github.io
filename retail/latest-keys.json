@@ -1,7 +1,7 @@
 {
-  "version": "5.1.492",
-  "notes": "5.1.492: Stems mit Wellenform im Player, Übe-Spuren-Klammer und Warnung, Einzähler-Ansage, Spurauswahl bei Stems, Fähnchen auf die 1, Gerätesteuerung im Player",
-  "date": "2026-12-11",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.492/StageCase-5.1.492.dmg",
-  "sha256": "f01a92f7ab0da9ad2bb1f7ea08d6727e228de869954d40a1050b329ee043cee7"
+  "version": "5.1.534",
+  "notes": "Projekte einzeln entfernen (🗑) in Player und Go, Abgleich mit Symbolen",
+  "date": "2026-12-13",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.534/StageCase-5.1.534.dmg",
+  "sha256": "7172c339b5176c6f0f3b34653853bdcacf308f4ad5efc684438f0e8a137b41e2"
 }
