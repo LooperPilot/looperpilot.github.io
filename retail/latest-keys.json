@@ -1,7 +1,7 @@
 {
-  "version": "5.1.534",
-  "notes": "Projekte einzeln entfernen (🗑) in Player und Go, Abgleich mit Symbolen",
-  "date": "2026-12-13",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.534/StageCase-5.1.534.dmg",
-  "sha256": "7172c339b5176c6f0f3b34653853bdcacf308f4ad5efc684438f0e8a137b41e2"
+  "version": "5.1.558",
+  "notes": "Solo nur diese Spur (Shift = mehrere), Leertaste in Go, Raster-Hinweis einzeilig",
+  "date": "2026-12-16",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.558/StageCase-5.1.558.dmg",
+  "sha256": "fb3fe454ade51e610c22dc4772d4fa3ab4f97a89f1c66411225afaba9f310242"
 }
