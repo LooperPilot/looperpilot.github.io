@@ -1,7 +1,7 @@
 {
-  "version": "5.1.558",
-  "notes": "Solo nur diese Spur (Shift = mehrere), Leertaste in Go, Raster-Hinweis einzeilig",
-  "date": "2026-12-16",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.558/StageCase-5.1.558.dmg",
-  "sha256": "fb3fe454ade51e610c22dc4772d4fa3ab4f97a89f1c66411225afaba9f310242"
+  "version": "5.1.565",
+  "notes": "Aufnehmen in Take Lanes, Kit-Filter, Hinweis bei markierten Spuren",
+  "date": "2026-12-17",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.565/StageCase-5.1.565.dmg",
+  "sha256": "515e8700dc484136a127d24945cf5c792cf7b5e356d8eb9af652844e261a6573"
 }
