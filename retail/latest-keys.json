@@ -1,7 +1,7 @@
 {
-  "version": "5.1.567",
-  "notes": "Aufnehmen: Spuren unter den Abschnitten, Einzähler jedes Mal",
+  "version": "5.1.571",
+  "notes": "5.1.571: Aufnehmen mit +REC/+CLIP-Spuren als Wellenform-Spuren, Takes einklappbar, „Zeige Spur in Ableton“ wählt die Aufnahme-Spur in Live",
   "date": "2026-12-17",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.567/StageCase-5.1.567.dmg",
-  "sha256": "e9174d295ed1158878ac77e3201122d36ea6073f78ca46a98fb97ec5f3e6e6b8"
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.571/StageCase-5.1.571.dmg",
+  "sha256": "f282d0adc35f62c809c18224fe2b9ce49a7632ead8915f3ee4014267297569e8"
 }
