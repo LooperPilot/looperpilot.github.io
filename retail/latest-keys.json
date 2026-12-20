@@ -1,7 +1,7 @@
 {
-  "version": "5.1.621",
-  "notes": "StageCase 5.1.621: Click-Patterns mit vier festen Zeilen, Anhören mit Laufbalken, Click-Sounds neu geordnet, Pakete ohne Ableton-Samples, Demo-Paket 9, iPhone-Arrangement wie im Player",
+  "version": "5.1.626",
+  "notes": "StageCase 5.1.626: Click 12 dB leiser (wie Lives Metronom), Signalwege mit Reiter Click (Abletons Routing mit Warnungen), Mein Click entfällt",
   "date": "2026-12-20",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.621/StageCase-5.1.621.dmg",
-  "sha256": "130bfdd750645a330a7105d76c2f1a9efc4ce32cceb67861016b0e4be79d4ae4"
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.626/StageCase-5.1.626.dmg",
+  "sha256": "741bdf124f715061f8f25c7ee49cac08ce3591020c0229eb7544473e37bdf34c"
 }
