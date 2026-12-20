@@ -1,7 +1,7 @@
 {
-  "version": "5.1.574",
-  "notes": "5.1.574: Aufnehmen mit AUDIO/MIDI-Kennzeichen, MIDI-Durchläufe als eigene Takes, +REC-Spuren ohne Eingang, Wellenformen nach neuer Aufnahme, Startknopf reagiert sicher",
-  "date": "2026-12-17",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.574/StageCase-5.1.574.dmg",
-  "sha256": "125b1683503be01d9788205f276532cf9e54a1ec470a271247703a23cfa6fc78"
+  "version": "5.1.621",
+  "notes": "StageCase 5.1.621: Click-Patterns mit vier festen Zeilen, Anhören mit Laufbalken, Click-Sounds neu geordnet, Pakete ohne Ableton-Samples, Demo-Paket 9, iPhone-Arrangement wie im Player",
+  "date": "2026-12-20",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.621/StageCase-5.1.621.dmg",
+  "sha256": "130bfdd750645a330a7105d76c2f1a9efc4ce32cceb67861016b0e4be79d4ae4"
 }
