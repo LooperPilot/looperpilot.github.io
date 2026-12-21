@@ -1,7 +1,7 @@
 {
-  "version": "5.1.626",
-  "notes": "StageCase 5.1.626: Click 12 dB leiser (wie Lives Metronom), Signalwege mit Reiter Click (Abletons Routing mit Warnungen), Mein Click entfällt",
-  "date": "2026-12-20",
-  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.626/StageCase-5.1.626.dmg",
-  "sha256": "741bdf124f715061f8f25c7ee49cac08ce3591020c0229eb7544473e37bdf34c"
+  "version": "5.1.649",
+  "notes": "Kanal-Icons im Monitor Mixer, Ableton Mixer, in den Panels MIXER und IN-EAR und im großen Fader; Soundkarte zeigt Datum der Presets",
+  "date": "2026-12-21",
+  "url": "https://github.com/LooperPilot/looperpilot.github.io/releases/download/retail-keys-v5.1.649/StageCase-5.1.649.dmg",
+  "sha256": "ae5923470a713bd27d3824afb4857a8a47b71d5fe9f4b3de98b824cbd7157c82"
 }
